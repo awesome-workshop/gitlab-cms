@@ -65,3 +65,4 @@
 [gitlab-private-runner]: https://gitlab.docs.cern.ch/docs/Build%20your%20application/CI-CD/Runners/private-runner-registration/
 [gitlab-need]: https://docs.gitlab.com/ci/yaml/needs/
 [gitlab-dependencies]: https://docs.gitlab.com/ci/yaml/#dependencies
+[gitlab-ssh]: https://gitlab.cern.ch/help/user/ssh.md#add-an-ssh-key-to-your-gitlab-account
